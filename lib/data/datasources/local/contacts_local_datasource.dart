@@ -86,7 +86,7 @@ class ContactsLocalDataSourceImpl implements ContactsLocalDataSource {
       final db = await _db;
       final trimmed = query.trim().toLowerCase();
       if (trimmed.isEmpty) {
-        return getContacts(limit: 50, skip: 0);
+        return await getContacts(limit: 50, skip: 0);
       }
       final pattern = '%$trimmed%';
       final rows = await db.rawQuery(
