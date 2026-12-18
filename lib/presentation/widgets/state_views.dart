@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Initial full-screen loading indicator.
 class ContactsLoadingView extends StatelessWidget {

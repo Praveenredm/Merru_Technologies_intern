@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'core/router/app_router.dart';
 import 'core/theme/app_theme.dart';
@@ -16,6 +16,8 @@ class ContactsManagerApp extends ConsumerWidget {
     return MaterialApp.router(
       title: 'Offline Contacts Manager',
       debugShowCheckedModeBanner: false,
+      builder: (context, child) =>
+          MaterialUiCompatibilityBridge(child: child!),
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: themeMode,

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Displays a contact's network avatar with graceful fallback to initials
 /// when offline or when the URL is missing/invalid.

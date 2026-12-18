@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Top status banner surfacing offline state, pending queue count, and sync failures.
 class ConnectivityBanner extends StatelessWidget {
